@@ -1,18 +1,23 @@
 /
+----
 HomePage
-
+------
 /login
-SessionForm
 
+SessionForm
+-------
 /signup
+
 SessionForm
-
+---------
 /my/user
+
 ProfileComponent
-
+---------
 Restaurant index (for when searching restaurants 
-/restaurants
 
+/restaurants
+------------
 Show Restaurant
 
 /restaurants/:restaurantId
