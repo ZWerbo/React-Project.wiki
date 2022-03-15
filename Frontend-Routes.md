@@ -14,5 +14,6 @@ Restaurant index (for when searching restaurants
 /restaurants
 
 Show Restaurant
+
 /restaurants/:restaurantId
 
