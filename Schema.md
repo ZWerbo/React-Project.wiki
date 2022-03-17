@@ -11,9 +11,9 @@
 | timeStamps      | datetime  | not null                  |
 | id              | integer   | not null, primary key     |
 | reviews         | integer   |                           |
+---------------------------
+User has_many reviews 
 
-
--User can have_many reviews 
 
 
 # Restaurants
@@ -26,7 +26,8 @@
 | address         | string    | not null                   |
 | menu            | string    | not null                   |
 ----------------------------------
-restaurants have_many reviews 
+Restaurant has_many reviews 
+
 
 
 # Restaurant Reviews
@@ -36,8 +37,9 @@ restaurants have_many reviews
 | restaurant_review | string    | not null                   |
 | restaurant_id     | integer   | not null                   |
 | author_id         | integer   | not null                   |
--review belongs_to a user 
--review belongs_to a restaurant 
+--------------------------
+Review belongs_to a user 
+Review belongs_to a restaurant 
 
 
 
