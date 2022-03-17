@@ -12,6 +12,7 @@
 | id              | integer   | not null, primary key     |
 | reviews         | integer   |                           |
 
+
 -User can have_many reviews 
 
 
