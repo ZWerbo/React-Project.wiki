@@ -1,17 +1,13 @@
-- /
-
-HomePage, has lots of restaurants on it.
+-  /
+      - HomePage, has lots of restaurants on it.
 
 - /login
-
-SessionForm
+      - SessionForm
 
 - /signup
-
-SessionForm
+      - SessionForm
 
 - /users/:userId
-
       - User Show Page
 
 - /restaurants
