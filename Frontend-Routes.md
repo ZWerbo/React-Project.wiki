@@ -1,24 +1,24 @@
-/
+-/
 
 HomePage
 
-/login
+-/login
 
 SessionForm
 
-/signup
+-/signup
 
 SessionForm
 
-/my/user
+-/users/:userId
 
 ProfileComponent
 
 Restaurant index (for when searching restaurants 
 
-/restaurants
+-/restaurants
 
 Show Restaurant
 
-/restaurants/:restaurantId
+-/restaurants/:restaurantId
 
