@@ -10,10 +10,12 @@
 | session_token   | string    | not null, indexed, unique |
 | timeStamps      | datetime  | not null                  |
 | id              | integer   | not null, primary key     |
+| reviews         | integer   |                           |
+
 -User can have_many reviews 
 
 
-#Restaurants
+# Restaurants
 
 | ColumnName      | Data Type | Details                    |
 |-----------------|-----------|----------------------------|
@@ -23,7 +25,7 @@
 -Restaurant can have many reviews 
 
 
-#Restaurant Reviews
+# Restaurant Reviews
 | ColumnName        | Data Type | Details                    |
 |-------------------|-----------|----------------------------|
 | id                | integer   | not null, indexed, primary |
