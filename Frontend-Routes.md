@@ -1,6 +1,6 @@
 - /
 
-HomePage
+HomePage, has lots of restaurants on it.
 
 - /login
 
@@ -12,13 +12,10 @@ SessionForm
 
 - /users/:userId
 
-ProfileComponent
-
-Restaurant index (for when searching restaurants 
+      - User Show Page
 
 - /restaurants
 
-Show Restaurant
-
 - /restaurants/:restaurantId
+      - RestaurantShow
 
