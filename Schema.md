@@ -23,7 +23,10 @@
 | id              | integer   | not null, indexed, primary |
 | restaurant_name | string    | not null                   |
 | review_id       | integer   | not null                   |
--Restaurant can have many reviews 
+| address         | string    | not null                   |
+| menu            | string    | not null                   |
+-
+restaurants have_many reviews 
 
 
 # Restaurant Reviews
