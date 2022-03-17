@@ -25,7 +25,7 @@
 | review_id       | integer   | not null                   |
 | address         | string    | not null                   |
 | menu            | string    | not null                   |
--
+----------------------------------
 restaurants have_many reviews 
 
 
