@@ -8,6 +8,12 @@
 
 
 
+| ColumnName        | Data Type | Details                    |
+|-------------------|-----------|----------------------------|
+| id                | integer   | not null, indexed, primary |
+| restaurant_review | string    | not null                   |
+| restaurant_id     | integer   | not null                   |
+| author_id         | integer   | not null                   |
 
 
 am I going to need schemas for the restaurants? or will that be info I connect to my site? 
