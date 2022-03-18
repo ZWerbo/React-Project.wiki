@@ -1,6 +1,5 @@
-{
-
-  entities: {
+    {
+    entities: {
 
     Restaurants: {
       29: {
