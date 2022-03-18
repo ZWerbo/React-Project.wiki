@@ -15,7 +15,12 @@
 
 - /restaurants
 
+     - Restaurant index page 
+     - Restaurant index item 
+
+
 - /restaurants/:restaurantId
 
       - RestaurantShow
+      - Review form
 
