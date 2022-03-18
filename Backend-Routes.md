@@ -3,6 +3,7 @@
  - GET api/users/:id -private page for user
  - PATCH api/user/:id -user can edit profile 
  - GET api/users/:id/favorites -user can pull up favorite restaurant(s)
+ - GET api/users/:id/reservations - user can check their reservations
 
 ### session 
  - POST api/session -login the user
@@ -20,6 +21,10 @@
 ### favorites 
  - POST /api/restaurants/restaurant_id/favorites -User can add restaurant to favorites 
  - DELETE /api/restaurants/:restaurant_id/favorites/:id -user can take restaurant off favorite
+
+### reservations 
+  - POST /api/restaurants/:rest_id/reservations -Make a reservation at restaurant 
+  - DELETE /api/restaurants/:rest_id/reservations/reserve_id -delete the reservation 
 
 
 
