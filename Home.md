@@ -1,3 +1,3 @@
 Welcome to the React-Project wiki!
 
-[[mvp|mvp]]
+[[Mvps|MVP list]]
