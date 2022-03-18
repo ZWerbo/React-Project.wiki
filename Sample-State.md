@@ -33,6 +33,26 @@
            restaurant_id: 34
         }
       }
+    Favorites: {
+         4: {
+            id: 4,
+            user_id: 1,
+            restaurant_id: 6
+           }
+         5: {
+            id: 7,
+            user_id: 1,
+            restaurant_id: 2
+           }
+      }
+    reservations: {
+         4: {
+            id: 1,
+            maker_id: 1,
+            restaurant_id: 1,
+            time: 'Feb 6, 2022 7:15"
+           }
+      }
     },
   ui: {
     loading: true/false,
