@@ -14,7 +14,6 @@
       - User Show Page
 
 - /restaurants
-
      - Restaurant index page 
      - Restaurant index item 
 
