@@ -32,8 +32,8 @@
            author_id: 1,
            restaurant_id: 34
         }
-    }
-  },
+      }
+    },
   ui: {
     loading: true/false,
     modal: true/false
