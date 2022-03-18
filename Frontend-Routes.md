@@ -14,11 +14,12 @@
       - User Show Page
 
 - /restaurants
-     - Restaurant index page 
-     - Restaurant index item 
+
+      - Restaurant index page 
+      - Restaurant index item 
 
 
-- /restaurants/:restaurantId
+- /restaurants/:restaurant_Id
 
       - RestaurantShow
       - Review form
