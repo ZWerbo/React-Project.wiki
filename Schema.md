@@ -42,6 +42,25 @@ Review belongs_to a user
 Review belongs_to a restaurant 
 
 
+# Favorite Restaurant 
+| ColumnName    | Data Type | Details                    |
+|---------------|-----------|----------------------------|
+| id            | integer   | not null, indexed, primary |
+| restaurant_id | integer   | not null                   |
+| user_id       | integer   | not null                   |
+
+
+
+# Reservations 
+| ColumnName    | Data Type     | Details                    |
+|---------------|---------------|----------------------------|
+| id            | integer       | not null, indexed, primary |
+| restaurant_id | integer       | not null                   |
+| user_id       | integer       | not null                   |
+| party_size    | integer       | not null                   |
+| date          | date          | not null                   |
+| time          | time?(string) | not null                   |
+
 
 
 am I going to need schemas for the restaurants? or will that be info I connect to my site? 
