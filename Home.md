@@ -1,5 +1,7 @@
 Welcome to the Open table (react project) wiki!
 
+https://opentabl.herokuapp.com/#/
+
 [[Mvps|MVP list]]
 
 [[Schema|Schema]]
